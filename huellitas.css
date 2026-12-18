@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf2;
+    color: #333;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #4b805d;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcf8b;
+}
+
+/* INICIO */
+.inicio {
+    background-color: #e4f0df;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.inicio h1 {
+    font-size: 40px;
+    color: #386448;
+    margin-bottom: 15px;
+}
+
+.inicio p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* BOTONES */
+.boton {
+    display: inline-block;
+    background-color: #e99a55;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: #d47d38;
+}
+
+/* ANIMALES */
+#animales {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#animales h2 {
+    color: #386448;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    background-color: white;
+    width: 230px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #00000020;
+}
+
+.tarjeta h3 {
+    color: #4b805d;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    margin: 8px 0;
+}
+
+/* REQUISITOS */
+#requisitos {
+    background-color: #e4f0df;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#requisitos h2 {
+    color: #386448;
+    margin-bottom: 15px;
+}
+
+#requisitos ul {
+    display: inline-block;
+    text-align: left;
+    margin-top: 20px;
+}
+
+#requisitos li {
+    margin: 10px;
+}
+
+/* CONTACTO */
+#contacto {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#contacto h2 {
+    color: #386448;
+    margin-bottom: 15px;
+}
+
+#contacto p {
+    margin-bottom: 25px;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background-color: #4b805d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .inicio h1 {
+        font-size: 30px;
+    }
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
