@@ -1,0 +1,278 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huellitas - Adopción de animales</title>
+    <link rel="stylesheet" href="huellitas.css">
+</head>
+
+<body>
+
+    <header>
+        <h2 class="logo">
+      <img src="perro carita fachera facherita.jpg" alt="Logo de Huellitas">
+       HUELLITAS
+      </h2>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#animales">Adopciones</a>
+            <a href="#requisitos">Requisitos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="inicio" id="inicio">
+        <h1>Un hogar para cada huellita</h1>
+        <p>Muchos animalitos esperan una familia que les dé amor.</p>
+        <a href="#animales" class="boton">Ver animales</a>
+    </section>
+
+    <section id="animales">
+        <h2>Animales en adopción</h2>
+        <p>Conocé a nuestros peuqeños amigos que buscan un hogar.</p>
+
+        <div class="contenedor">
+
+            <div class="tarjeta">
+                <h3>emma 🐶</h3>
+                <p>Edad: 7 años</p>
+                <p>Es juguetona y muy cariñosa.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>coquito 🐱</h3>
+                <p>Edad: 6 meses</p>
+                <p>Es tranquilo y le gusta los mimos.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>felix 🐾</h3>
+                <p>Edad: 7 meses</p>
+                <p>Es malo pero amoroso y juguetón.</p>
+            </div>
+              <div class="tarjeta">
+            <h3>Haru 🐱</h3>
+            <p>Edad: 4 años</p>
+            <p>el mejor de tdos❤️.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>Humo 🐱</h3>
+            <p>Edad: 3 año</p>
+            <p>es lindo y muy amoroso, le encanta dormir.</p>
+        </div>
+
+
+        </div>
+    </section>
+
+    <section id="requisitos">
+        <h2>Requisitos para adoptar</h2>
+        <p>Adoptar es una responsabilidad. Una mascota necesita cuidados y cariño.</p>
+
+        <ul>
+            <li>Tener un lugar seguro para el animal.</li>
+            <li>Contar con tiempo para cuidarlo.</li>
+            <li>Darle de comer.</li>
+            <li>Tratarlo con amor.</li>
+        </ul>
+    </section>
+
+    <section id="contacto">
+        <h2>¿Querés adoptar?</h2>
+        <p>Contactanos para conocer más sobre nuestros animalitos.</p>
+        <a href="mailto:huellitas@example.com" class="boton">Contactar</a>
+    </section>
+
+    <footer>
+        <p>🐾 HUELLITAS - Adopción responsable</p>
+        <p>luciano hernandez</p>
+    </footer>
+
+</body>
+</html>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf2;
+    color: #333;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #4b805d;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcf8b;
+}
+
+/* INICIO */
+.inicio {
+    background-color: #e4f0df;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.inicio h1 {
+    font-size: 40px;
+    color: #386448;
+    margin-bottom: 15px;
+}
+
+.inicio p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* BOTONES */
+.boton {
+    display: inline-block;
+    background-color: #e99a55;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: #d47d38;
+}
+
+/* ANIMALES */
+#animales {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#animales h2 {
+    color: #386448;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    background-color: white;
+    width: 230px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #00000020;
+}
+
+.tarjeta h3 {
+    color: #4b805d;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    margin: 8px 0;
+}
+
+/* REQUISITOS */
+#requisitos {
+    background-color: #e4f0df;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#requisitos h2 {
+    color: #386448;
+    margin-bottom: 15px;
+}
+
+#requisitos ul {
+    display: inline-block;
+    text-align: left;
+    margin-top: 20px;
+}
+
+#requisitos li {
+    margin: 10px;
+}
+
+/* CONTACTO */
+#contacto {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#contacto h2 {
+    color: #386448;
+    margin-bottom: 15px;
+}
+
+#contacto p {
+    margin-bottom: 25px;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background-color: #4b805d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .inicio h1 {
+        font-size: 30px;
+    }
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
